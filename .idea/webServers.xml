@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="684ac5e2-6ca4-4628-a656-ced52a4cf211" name="4v8">
+        <fileTransfer accessType="SFTP" host="8.141.112.33" port="22" sshConfigId="9a964aac-ff10-4fd2-83bf-bc3f61f6f469" sshConfig="root@8.141.112.33:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

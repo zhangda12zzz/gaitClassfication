@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="root@8.141.120.76:22 password" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="4v8">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/gait_disease" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@8.137.81.11:22 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/gait_disease" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@8.141.120.76:22 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/gait_dease" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>

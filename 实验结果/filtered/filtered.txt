@@ -1,0 +1,18 @@
+训练集平局召回率分数：0.9947238144867118
+              precision    recall  f1-score   support
+
+           0     0.8448    0.9447    0.8920       651
+           1     0.9373    0.8264    0.8784       651
+
+    accuracy                         0.8856      1302
+   macro avg     0.8910    0.8856    0.8852      1302
+weighted avg     0.8910    0.8856    0.8852      1302
+
+F1 Score on Test Set: 0.8783673469387755
+--Confusion Matrix--
+Predicted          0          1
+True                           
+0          94.470046   5.529954
+1          17.357911  82.642089
+{'LR': [0.9386789994788952, {'C': 0.15}], 'SVM': [0.9986820392565573, {'C': 2.333333333333333, 'gamma': 0.01, 'kernel': 'rbf'}], 'DT': [0.9525403856175091, {'max_depth': 20}], 'LDA': [0.9327601181170749, {'solver': 'svd'}], 'KNN': [1.0, {'n_neighbors': 3, 'weights': 'uniform'}]}
+Elapsed time: 7.299856662750244 seconds

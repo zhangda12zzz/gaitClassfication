@@ -1,0 +1,18 @@
+训练集f1平均分数：0.9874761160326558
+              precision    recall  f1-score   support
+
+         0.0     0.8545    0.9386    0.8946       651
+         1.0     0.9319    0.8402    0.8837       651
+
+    accuracy                         0.8894      1302
+   macro avg     0.8932    0.8894    0.8891      1302
+weighted avg     0.8932    0.8894    0.8891      1302
+
+F1 Score on Test Set: 0.8836833602584814
+--Confusion Matrix--
+Predicted        0.0        1.0
+True                           
+0.0        93.855607   6.144393
+1.0        15.975422  84.024578
+{'LR': [0.9129755080771236, {'C': 0.15}], 'SVM': [0.9887962480458572, {'C': 1.4444444444444444, 'gamma': 0.1, 'kernel': 'rbf'}], 'DT': [0.9716540733020672, {'max_depth': 10}], 'LDA': [0.9103461003995136, {'solver': 'svd'}], 'KNN': [1.0, {'n_neighbors': 3, 'weights': 'uniform'}]}
+Elapsed time: 8.595137119293213 seconds
